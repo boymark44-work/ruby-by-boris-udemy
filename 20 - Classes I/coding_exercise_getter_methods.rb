@@ -29,6 +29,7 @@ class Airplane
 end
 
 airplane = Airplane.new 
+p airplane.inspect
 p airplane.maker 
 p airplane.model
 p airplane.seats 
