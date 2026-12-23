@@ -1,4 +1,4 @@
-# Define an Project class below.
+# Define a Project class below.
 # The instantiation should define 3 instance variables:
 #  - @name set to "Q4 Tech updates"
 #  - @budget set to 100000
@@ -10,18 +10,19 @@
 # Define 1 setter method (budget=) to update the value 
 # of the @budget instance variable
 
+
 class Project
   def initialize
-    @name = "Q4 Tech updates"
+    @name = "Q4 Tech Updates"
     @budget = 100_000
-    @team_members = ["Piers", "Rob", "Jon"]
+    @team_members = ["Piers", "Rob", "John"]
   end
 
-  def name 
-    @name 
+  def name
+    @name
   end
 
-  def budget 
+  def budget
     @budget
   end
 
@@ -29,15 +30,19 @@ class Project
     @team_members
   end
 
-  #* Setter Method: 
-  def budget=(new_budget) 
+  # The setter method demo:
+  def budget=(new_budget)
     @budget = new_budget
   end
 end
 
-project = Project.new 
-p project.name 
-p project.budget
-p project.team_members
-project.budget = 200_000
-p project.budget
+# Define an instance object first:
+project = Project.new
+puts "New object = #{project}"
+puts "Their initialized values = #{project.inspect}"
+
+# The setter method implementation:
+puts "\n"
+puts "Original initialized value = #{project.budget}"
+project.budget = 500_000
+puts "Updated budget via setter = #{project.budget}"
