@@ -2,10 +2,11 @@
 #* A shorthand syntax to access instance variables.
 #* Works the same as getter and setter especially for variables that are needed to be override.
 #* Simplify the code even further.
+
+
 class Guitar
-  #* We remove the "price" as we want to read and write unto it. 
   attr_reader :type, :wood, :strings
-  attr_accessor :price
+  attr_accessor :price # => short-hand syntax for an instance that is need to read and write
 
   def initialize
     @type = "Acoustic"
@@ -14,8 +15,8 @@ class Guitar
     @price = 1500
   end
 
-  def to_s 
-    "An #{@type} #{@wood} guitar with #{@strings} strings."
+  def to_s
+    "A #{@type} #{@wood} guitar with #{@strings} strings."
   end
 end
 
