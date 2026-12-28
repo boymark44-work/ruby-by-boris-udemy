@@ -26,4 +26,8 @@
 
 3. The setter methods.
 - The setter method is a complement to getter methods where we can write values to an existing instance variable.
-- 
+
+
+###### Dec. 28, 2026
+- I am here on Classes II already.
+- I am bothered why my commits are not reflecting on the heatmap in Github.
